@@ -1,0 +1,7 @@
+services:
+  - type: cron
+    name: nicobel-cron
+    schedule: "@hourly"
+    env: python
+    buildCommand: ""
+    startCommand: "python nicobel_autonomo_lstm.py"
